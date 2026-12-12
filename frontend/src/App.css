@@ -1,0 +1,13 @@
+.app { max-width: 720px; margin: 0 auto; padding: 32px 16px; text-align: left; }
+.form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+.form input[type="text"] { flex: 1; min-width: 200px; padding: 10px; font-size: 16px; }
+.form input[type="number"] { width: 70px; padding: 10px; font-size: 16px; }
+button { padding: 10px 18px; font-size: 16px; cursor: pointer; }
+.error { color: #e5484d; }
+.question { border: 1px solid rgba(128,128,128,.4); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+.option { display: block; width: 100%; text-align: left; margin-top: 8px; padding: 10px 12px; border: 1px solid rgba(128,128,128,.4); border-radius: 8px; background: transparent; color: inherit; }
+.option.selected { border-color: #7c5cff; background: rgba(124,92,255,.15); }
+.option.correct { border-color: #2da44e; background: rgba(45,164,78,.2); }
+.option.wrong { border-color: #e5484d; background: rgba(229,72,77,.2); }
+.explanation { margin-top: 10px; font-size: 14px; opacity: .85; }
+.score { font-size: 20px; font-weight: bold; margin: 16px 0; }
