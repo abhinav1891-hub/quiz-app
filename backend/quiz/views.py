@@ -19,7 +19,7 @@ def generate_quiz_view(request):
 
     if not topic:
         return Response({"error": "topic is required"}, status=400)
-    if not 1 <= count <= 10:
+    if not 1 <= count <= 30:
         return Response({"error": "count must be between 1 and 10"}, status=400)
 
     try:
